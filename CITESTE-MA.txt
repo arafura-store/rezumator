@@ -1,0 +1,54 @@
+REZUMATOR VIDEO - cum il pornesti (Windows)
+============================================
+
+1. Dezarhiveaza folderul "rezumator" (click dreapta pe .zip -> Extrage tot).
+   Pune-l de exemplu in Documente.
+
+2. Dublu-click pe PORNESTE.bat
+   - Daca Windows spune "Windows a protejat PC-ul": apasa "Mai multe informatii" -> "Ruleaza oricum".
+   - Daca nu ai Python, il instaleaza singur. Apoi mai dai o data dublu-click pe PORNESTE.bat.
+   - Prima pornire dureaza cateva minute (descarca componentele). Data viitoare porneste repede.
+
+3. Se deschide o pagina in browser (http://localhost:8501). Asta e aplicatia.
+   Fereastra neagra trebuie sa ramana deschisa cat lucrezi.
+
+4. Pune cheia Claude in Setari (stanga) si apasa Salveaza. O singura data.
+
+CHEIA CLAUDE (API key)
+----------------------
+Abonamentul Claude de pe claude.ai NU include folosirea din aplicatii. Trebuie o cheie separata:
+  a) Intra pe https://console.anthropic.com si fa-ti cont (poti folosi acelasi email).
+  b) La "Billing" pui un card si incarci credit (ex. 5-10 dolari ajung pentru multe rezumate).
+  c) La "API Keys" apasi "Create Key", copiezi cheia (incepe cu sk-ant-) si o lipesti in aplicatie.
+  Un rezumat costa de obicei cativa centi, in functie de lungimea videoclipului.
+
+CE FACE
+-------
+- "Adauga videoclip": lipesti linkuri YouTube/TikTok -> primesti idei principale,
+  minitutorial pas cu pas si idei de postari originale. Optional descarca si videoclipul.
+- "Cauta pe YouTube": scrii un subiect (ex. "retete pentru diabetici"), bifezi ce iti place, analizezi.
+- "Biblioteca mea": toate rezumatele salvate, filtrate dupa tema si cuvinte cheie.
+  Le poti descarca intr-un fisier text.
+
+Daca videoclipul nu are subtitrare (des la TikTok), aplicatia asculta sunetul si il transcrie
+pe calculatorul tau. E gratuit, dar dureaza 1-3 minute pe videoclip. Prima data descarca si
+modelul de transcriere (cateva sute de MB).
+
+Datele tale stau in folderul "date" (videoclipuri, biblioteca, setari).
+
+IMPORTANT: foloseste pentru cercetare personala. Nu reposta videoclipurile altora
+(incalca drepturile de autor si regulile YouTube/TikTok). Ideile rescrise de tine sunt in regula.
+
+ACTUALIZARE (versiune noua)
+---------------------------
+Inchide fereastra neagra. Dezarhiveaza zip-ul nou PESTE folderul vechi "rezumator"
+si alege "Inlocuieste fisierele". Biblioteca, cheia si videoclipurile tale raman
+(stau in folderul "date"). Apoi dublu-click pe PORNESTE.bat.
+
+TOT CANALUL UNUI AUTOR
+----------------------
+In tabul "Tot canalul unui autor" lipesti linkul canalului de YouTube sau al
+profilului de TikTok, alegi cate clipuri noi vrei, apesi "Bifeaza toate cele noi"
+si "Analizeaza". Clipurile deja analizate sunt marcate cu bifa verde.
+La TikTok, citirea profilului merge uneori greu (TikTok o blocheaza); atunci
+pune linkurile clipurilor la "Adauga videoclip".

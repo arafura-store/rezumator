@@ -1,0 +1,5 @@
+streamlit>=1.40
+yt-dlp
+anthropic>=2.20
+faster-whisper
+imageio-ffmpeg
